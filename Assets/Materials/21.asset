@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6940cdda447048efa58605bd546f9920, type: 3}
+  m_Name: 21
+  m_EditorClassIdentifier: 
+  Frames:
+  - DelayInMs: 200
+    Sprite: {fileID: 21300000, guid: 4ed9dacb067e8ac41bf81ed13e4e53eb, type: 3}
+  - DelayInMs: 200
+    Sprite: {fileID: 21300000, guid: 3c3129dee9f734046b0d239ad335a9f5, type: 3}
+  - DelayInMs: 200
+    Sprite: {fileID: 21300000, guid: 9c21d1879291b314db4221191e0a9753, type: 3}
+  - DelayInMs: 200
+    Sprite: {fileID: 21300000, guid: a18332aa407ed5b4288f3a556f12a9c3, type: 3}
+  - DelayInMs: 200
+    Sprite: {fileID: 21300000, guid: ad99b70459ac7754abf7b7c8948d9aaf, type: 3}
+  - DelayInMs: 200
+    Sprite: {fileID: 21300000, guid: 949e9b76c6d90bc419d41f379d0f1ff6, type: 3}

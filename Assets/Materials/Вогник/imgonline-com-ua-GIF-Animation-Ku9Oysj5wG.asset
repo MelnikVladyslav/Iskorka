@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6940cdda447048efa58605bd546f9920, type: 3}
+  m_Name: imgonline-com-ua-GIF-Animation-Ku9Oysj5wG
+  m_EditorClassIdentifier: 
+  Frames:
+  - DelayInMs: 200
+    Sprite: {fileID: 21300000, guid: cf29c1a1e337a5c44a92c740582bc533, type: 3}
+  - DelayInMs: 200
+    Sprite: {fileID: 21300000, guid: 440125045b7023a4bab31928be072fbf, type: 3}
+  - DelayInMs: 200
+    Sprite: {fileID: 21300000, guid: 9ea2da60f1f395f47b080348b94eb5b7, type: 3}
+  - DelayInMs: 200
+    Sprite: {fileID: 21300000, guid: 627ed19833bfe4c4a9961a9143cd5e3f, type: 3}
+  - DelayInMs: 200
+    Sprite: {fileID: 21300000, guid: ff0747cadc01e814092058689e3e7927, type: 3}
+  - DelayInMs: 200
+    Sprite: {fileID: 21300000, guid: 5126f1b566402a6489c8fd572fbee81b, type: 3}

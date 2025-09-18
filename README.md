@@ -1,0 +1,2 @@
+# Iskorka
+Game on hakaton.
